@@ -30,7 +30,7 @@
 
 ## [REQ-002] Jira Cloud Requirement Source
 
-**Description**: The review reads a linked Jira Cloud issue (summary, description, acceptance criteria, and comments) through a read-only account, so pull requests at work are reviewed against what the issue asks. It replaces REQ-001's "Jira source not configured" outcome when the Jira inputs are set.
+**Description**: The review reads a linked Jira Cloud issue (summary, description, acceptance criteria, and comments) through a read-only account, so pull requests in organization repositories are reviewed against what the issue asks. It replaces REQ-001's "Jira source not configured" outcome when the Jira inputs are set.
 
 **Priority**: High
 

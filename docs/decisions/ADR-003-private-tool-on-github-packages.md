@@ -15,7 +15,7 @@ We will pack Integricode as a .NET tool and publish it to GitHub Packages from a
 
 - Code and package stay private; only the owner's repositories, and those the access setting allows, can use it.
 - Each adopting repository needs one more secret.
-- The employer's repositories, owned by another organization, cannot call the workflow until the repository becomes public or another distribution is chosen.
+- Repositories owned by another organization cannot call the workflow until the repository becomes public or another distribution is chosen.
 
 ## Alternatives Considered
 
