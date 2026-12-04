@@ -20,7 +20,7 @@ The product PRD states the problem and its evidence: see [prd.md](../prd.md). In
 - **Pull-request author (the owner).**
   - As an author, I want the review to start when I mark a pull request ready, so I learn about bugs and requirement gaps before I request a reviewer.
   - As an author in a personal repository, I want the review to read the REQ entry named in the pull request, so I never paste requirements anywhere.
-  - As an author at work, I want the review to read the linked Jira issue's acceptance criteria and clarifications, so a mismatch with what was asked shows up before my colleague looks.
+  - As an author on an organization repository, I want the review to read the linked Jira issue's acceptance criteria and clarifications, so a mismatch with what was asked shows up before my colleague looks.
   - As an author, I want every finding to quote the requirement, point to the code, and describe how it fails, so I can confirm or dismiss it in seconds.
   - As an author who pushed fixes, I want to ask for a new review by commenting `@integricode review`, with the earlier findings marked outdated, so I know what still applies.
   - As an author, I want to ask for a review while the pull request is still a draft, by commenting `@integricode review`, so I can check it before marking it ready.
@@ -43,7 +43,7 @@ The goals, metrics, baselines, targets, and kill criterion of the product PRD ap
 - Requirement sources other than Jira Cloud and REQ entries, including Jira Server or Data Center and GitHub Issues.
 - Bug findings on lines the pull request does not change.
 - A dashboard for the success metrics; they are computed from the recorded results.
-- Opening it to the team at work or to other organizations; that is a rollout decision of the product PRD.
+- Opening it to the owner's team or to other organizations; that is a rollout decision of the product PRD.
 
 ## Functional Requirements
 
@@ -102,7 +102,7 @@ The goals, metrics, baselines, targets, and kill criterion of the product PRD ap
 - Jira: read access to the Jira site, through a credential stored as a repository secret.
 - REQ entries: the dev-flow/v1 `docs/requirements.md` format.
 - A model provider account, paid by the owner for his own use.
-- The employer's approval gates use on the employer's repositories, not the build.
+- The organization's approval gates use on organization repositories, not the build.
 
 ## Risks and Mitigations
 
@@ -113,7 +113,7 @@ The risks of the product PRD apply: see [prd.md](../prd.md). Specific to this de
 | Authors forget to name the requirement in the pull request, so most reviews end in incomplete coverage | Medium | Medium | The summary says what was missing and how to link it (FR-7) |
 | After a push, the author reads findings from an older commit without noticing | Medium | Medium | The summary shows the head SHA reviewed, and a re-review updates it and marks earlier findings outdated (FR-13, FR-14) |
 | Anyone who can comment starts paid model runs or reaches credentials | Medium | High | Only people with write access start a review by comment (FR-2), and forks are always skipped (FR-3) |
-| The Jira path cannot be tested on the employer's site before approval | High | Medium | Test it on a Jira site the owner controls |
+| The Jira path cannot be tested on the organization's Jira site before approval | High | Medium | Test it on a Jira site the owner controls |
 
 ## Release Criteria
 
@@ -127,7 +127,7 @@ The risks of the product PRD apply: see [prd.md](../prd.md). Specific to this de
 ## Open Questions
 
 - **Model for the owner's use:** which model provider and model the owner configures first, given cost per review. Owner: Gabriel. Blocks approval: no.
-- Baselines and the employer's approval are tracked in the product PRD.
+- Baselines and the organization's approval are tracked in the product PRD.
 
 ## Traceability
 
